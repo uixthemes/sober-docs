@@ -10,6 +10,7 @@ dist/
 # Editor / OS
 .DS_Store
 .idea/
+.vscode/
 *.swp
 
 # Env
@@ -19,6 +20,7 @@ dist/
 
 # AI
 CLAUDE.local.md
+.claude/settings.local.json
 
 # Vale
 .vale/styles/alex
