@@ -43,3 +43,13 @@ sidebar:
 ## Callouts
 
 Use Starlight asides (`:::note`, `:::tip`, `:::caution`, `:::danger`, optional custom title `:::caution[Important]`). Do not use docsify syntax (`?>`, `!>`, `> [!NOTE]`).
+
+## Writing standards
+
+- **Voice**: second person ("you"), present tense, active voice, contractions OK.
+- **Avoid**: "easy", "simple", "just", "obviously", "merely", "of course".
+- **UI labels**: **bold**, e.g. "Click **Save Changes**".
+- **Paths**: **Appearance > Customize > Header** (the `>` separator used across this site).
+- **Plain words**: use not utilize, help not assist, change not modify, to not in order to.
+- **Terms**: **Theme Options** for the Customizer settings documented in the `theme-options` section; demo content (not sample data or demo data).
+- Existing pages keep their original wording; rewrite them to this style only when you edit them for another reason.
