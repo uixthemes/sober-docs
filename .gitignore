@@ -22,7 +22,3 @@ dist/
 CLAUDE.local.md
 .claude/settings.local.json
 
-# Vale
-.vale/styles/alex
-.vale/styles/proselint
-.vale/styles/write-good

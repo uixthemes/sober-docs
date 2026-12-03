@@ -53,3 +53,4 @@ Use Starlight asides (`:::note`, `:::tip`, `:::caution`, `:::danger`, optional c
 - **Plain words**: use not utilize, help not assist, change not modify, to not in order to.
 - **Terms**: **Theme Options** for the Customizer settings documented in the `theme-options` section; demo content (not sample data or demo data).
 - Existing pages keep their original wording; rewrite them to this style only when you edit them for another reason.
+- Drafting and reviewing pages: `.claude/skills/write-docs/` (page patterns, screenshots, self-check).
