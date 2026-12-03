@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-User documentation for the Sober WooCommerce WordPress theme, built with **Astro 6 + Starlight 0.39**. Hosted at `https://docs.uix.store/sober/`. Pure documentation site — no API routes, no server code, no database. Sibling project: `uixthemes/milano-docs` uses the same stack and conventions.
+User documentation for the Sober WooCommerce WordPress theme, built with **Astro 7 + Starlight 0.43**. Hosted at `https://docs.uix.store/sober/`. Pure documentation site — no API routes, no server code, no database. Sibling project: `uixthemes/milano-docs` uses the same stack and conventions.
 
 ## Developer commands
 
