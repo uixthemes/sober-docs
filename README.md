@@ -84,13 +84,9 @@ pnpm exec markdownlint-cli2
 
 ## Deploying
 
-`.github/workflows/deploy.yml` builds the site, `rsync`s `./dist/` to the VPS, and purges the Cloudflare cache for `/sober/*`. It is manual-only (`workflow_dispatch`) until these repo secrets are configured:
+`main` is production. Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site, `rsync`s `./dist/` to the VPS, and purges the Cloudflare cache for `/sober/`. To deploy without pushing, run `gh workflow run deploy.yml` or use **Run workflow** on the **Actions** tab.
 
-- `VPS_SSH_HOST`, `VPS_SSH_USER`, `VPS_SSH_KEY`, `VPS_DEPLOY_PATH`
-- `VPS_SSH_PORT` (optional, defaults to 22)
-- `CLOUDFLARE_ZONE_ID`, `CLOUDFLARE_API_TOKEN`
-
-To deploy from your machine instead, use `./deploy.sh` (supports `--dry-run` and `--no-build`).
+The secrets are shared at the `uixthemes` organization level: `VPS_SSH_HOST`, `VPS_SSH_KEY`, `VPS_KNOWN_HOSTS`, `VPS_SSH_PORT` (optional), `CLOUDFLARE_ZONE_ID`, `CLOUDFLARE_API_TOKEN`.
 
 ## Project structure
 
@@ -104,6 +100,5 @@ To deploy from your machine instead, use `./deploy.sh` (supports `--dry-run` and
 │   ├── components/             # Starlight component overrides
 │   ├── plugins/                # remark plugins
 │   └── styles/custom.css       # brand overrides
-├── .github/workflows/          # CI / deploy
-└── deploy.sh                   # manual deploy script
+└── .github/workflows/          # CI / deploy
 ```
