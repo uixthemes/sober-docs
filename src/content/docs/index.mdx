@@ -6,6 +6,36 @@ head:
   # Full <title> for the homepage; Starlight would otherwise repeat the site name.
   - tag: title
     content: Sober WordPress Theme Documentation | UIX Themes
+  # The old Docsify site used hash URLs (/sober/#/header/logo?id=anchor).
+  # Browsers never send the hash to the server, so send those visitors to the new page here.
+  # Keep the page list in step with the Docsify .md redirects in docs.uix.store.conf.
+  - tag: script
+    content: |
+      (function () {
+        var m = location.hash.match(/^#\/([^?]*?)(?:\.md)?\/?(?:\?id=(.+))?$/);
+        if (!m) return;
+        var p = m[1].replace(/(^|\/)README$/, '');
+        // Pages that were merged or renamed. A # picks the section of a merged page.
+        var pages = {
+          '': 'getting-started',
+          'getting-started/introduce': 'getting-started',
+          'getting-started/wordpress-information': 'getting-started/before-install#wordpress-information',
+          'getting-started/requirements': 'getting-started/before-install#requirements',
+          'getting-started/file-included': 'getting-started/before-install#files-included-in-the-package',
+          'installation/download-sober': 'getting-started/install-theme#step-1-download-theme',
+          'installation/install-sober': 'getting-started/install-theme#step-2-install-theme',
+          'installation/install-plugins': 'getting-started/install-theme#step-3-install-plugins',
+          'installation/config-plugins': 'getting-started/install-theme#step-4-config-image-sizes',
+          'installation/enable-portfolio-support': 'getting-started/install-theme#step-5-enable-portfolio-support',
+          'installation/import-demo': 'getting-started/install-theme#step-6-import-demo',
+          'theme-options/typhography': 'theme-options/typography',
+        };
+        // Every other page kept its path.
+        if (Object.prototype.hasOwnProperty.call(pages, p)) p = pages[p];
+        var parts = p.split('#');
+        var hash = parts[1] || m[2];
+        location.replace('/sober/' + (parts[0] ? parts[0] + '/' : '') + (hash ? '#' + hash : ''));
+      })();
 hero:
   tagline: Install, customize, and run your WooCommerce store with Sober.
   actions:
