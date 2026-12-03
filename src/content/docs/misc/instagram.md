@@ -1,6 +1,6 @@
 ---
 title: 'Instagram'
-description: 'Instagram — Sober WordPress theme documentation.'
+description: 'Connect your Instagram account to the Sober WordPress theme by generating an Instagram access token.'
 sidebar:
   order: 3
 ---

@@ -1,7 +1,8 @@
 ---
-title: 'Header'
+title: 'Header panel'
 description: 'This panel contains sections which have options that helping you control your site header, like top bar, logo, header icons, header layout...'
 sidebar:
+  label: 'Header'
   order: 9
 ---
 

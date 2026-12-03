@@ -1,7 +1,8 @@
 ---
-title: 'Menus'
+title: 'Menus panel'
 description: 'Actually, this is a default panel of WordPress. This panel is used for managing navigation menus for content you have already published on your site.'
 sidebar:
+  label: 'Menus'
   order: 6
 ---
 
