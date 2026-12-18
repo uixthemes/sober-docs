@@ -6,73 +6,73 @@ sidebar:
   order: 3
 ---
 
-**Version 3.6.8**
+## Version 3.6.8
 
 - Updated - Update bundled plugins.
 - Updated - Update WooCommerce templates.
 
-**Version 3.6.7**
+## Version 3.6.7
 
 - Updated - Update bundled plugins.
 - Updated - Update WooCommerce templates.
 
-**Version 3.6.6**
+## Version 3.6.6
 
 - Updated - Update bundled plugins.
 - Updated - Update WooCommerce templates.
 
-**Version 3.6.5**
+## Version 3.6.5
 
 - Updated - Update bundled plugins.
 - Updated - Update WooCommerce templates.
 - Fixed - Fix CSS issues with Cart and Checkout blocks.
 
-**Version 3.6.4**
+## Version 3.6.4
 
 - Updated - Update bundled plugins.
 - Updated - Update WooCommerce templates.
 
-**Version 3.6.3**
+## Version 3.6.3
 
 - Fixed - Fix missing div placement in checkout login form template.
 
-**Version 3.6.2**
+## Version 3.6.2
 
 - Update - Update WC templates.
 
-**Version 3.6.1**
+## Version 3.6.1
 
 - Update - Update WC templates.
 
-**Version 3.6.0**
+## Version 3.6.0
 
 - Security - Fixed broken access control in the `save_menu_item_data` function by adding proper permission and nonce checks.
 
-**Version 3.5.13**
+## Version 3.5.13
 
 - Update - Update bundled plugins.
 - Update - Update WC templates.
 
-**Version 3.5.12**
+## Version 3.5.12
 
 - Update - Update bundled plugins
 - Fix - Issue with Product Quick View allowing access to private/hidden products.
 
-**Version 3.5.11**
+## Version 3.5.11
 
 - Update - Update bundled plugins.
 - Update - Update WC templates.
 
-**Version 3.5.10**
+## Version 3.5.10
 
 - Update - Update WC templates.
 
-**Version 3.5.9**
+## Version 3.5.9
 
 - Update - Update bundled plugins.
 - Update - Update WC templates.
 
-**Version 3.5.8**
+## Version 3.5.8
 
 - Improve - Implement debounce for search function to improve performance.
 - Update - Update version of bundled plugins.
@@ -80,55 +80,48 @@ sidebar:
 - Update - Update CSS to support new style for invalid swatches.
 - Fix - Fix CSS issues of missing CSS for `screen-reader-text` extenders.
 
-**Version 3.5.7**
+## Version 3.5.7
 
 - Update - Update bundled plugins.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.5.6**
+## Version 3.5.6
 
 - Fix - The appearance issue with product sorting options.
 
-**Version 3.5.5**
+## Version 3.5.5
 
 - Update - Update bundled plugins.
 - Fix - Out-of-date templates of WooCommerce.
 - Fix - Resolved compatibility issues with WPML for AJAX search.
 
-**Version 3.5.4**
+## Version 3.5.4
 
 - Update - Update bundled plugins.
 - Fix - Out-of-date templates of WooCommerce.
 - Fix - Elementor Full Width template does not work properly.
 
-**Version 3.5.3**
+## Version 3.5.3
 
 - Update - Update bundled plugins.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.5.2**
+## Version 3.5.2
 
 - Fix - Some settings of the theme do not work properly.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.5.1**
-
-**_Theme_**
+## Version 3.5.1
 
 - Update - Update plugins.
 - Fix - Remove warnings of loading translations too soon.
-
-**_Addons Plugin_**
-
 - Fix - Change the textdomain to "sober-addons" to fix the problem with translation files.
 
 :::caution[Translation Update Required]
 This release of Sober Addons includes substantial code changes that require translations to be re-generated. If you have created custom translations, they will need to be updated to ensure proper display of text in your chosen language. We apologize for any inconvenience this may cause.
 :::
 
-**Version 3.5.0**
-
-**_Theme_**
+## Version 3.5.0
 
 - Update - Update plugins.
 - New - Add a new setting to change the position of the category description.
@@ -136,62 +129,42 @@ This release of Sober Addons includes substantial code changes that require tran
 - Tweak - Support custom wishlist icons on the header.
 - Fix - Out-of-date templates of WooCommerce.
 - Fix - CSS issues with the product card.
-
-**_Addons Plugin_**
-
 - Fix - Warnings with Elementor widgets.
 - Fix - Elementor module Motion doesn't work with new containers.
 
-**Version 3.4.24**
-
-**_Theme_**
+## Version 3.4.24
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.4.23**
-
-**_Theme_**
+## Version 3.4.23
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.4.22**
-
-**_Theme_**
+## Version 3.4.22
 
 - Update - Update plugins.
 - Fix - CSS issues with the Cart and Checkout blocks.
 
-**Version 3.4.21**
-
-**_Theme_**
+## Version 3.4.21
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
-
-**_Addons Plugin_**
-
 - Fix - Warnings with the Elementor widget Banner.
 - Fix - Style issues with the Size Guide modal.
 
-**Version 3.4.20**
-
-**_Theme_**
+## Version 3.4.20
 
 - Update - Update plugins.
 - Fix - CSS issues of WooCommerce notices.
 
-**Version 3.4.19**
-
-**_Theme_**
+## Version 3.4.19
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.4.18**
-
-**_Theme_**
+## Version 3.4.18
 
 - Update - Update plugins.
 - Fix - Infinite scrolling doesn't work after filtering products.
@@ -199,66 +172,39 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Font issues with Google fonts.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.4.17**
-
-**_Theme_**
+## Version 3.4.17
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
-
-**_Addons Plugin_**
-
 - Fix - The fatal error with widget Products Filter when the filter by stock status is enabled.
 
-**Version 3.4.16**
-
-**_Theme_**
+## Version 3.4.16
 
 - Fix - The CSS issue with pagination of Related Products carousel.
-
-**_Addons Plugin_**
-
 - Tweak - Product Tabs now supports customzing tabs of group.
 
-**Version 3.4.15**
-
-**_Theme_**
+## Version 3.4.15
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
-
-**_Addons Plugin_**
-
 - Tweak - Product Grid now supports a minimum of 2 columns.
 
-**Version 3.4.14**
-
-**_Theme_**
+## Version 3.4.14
 
 - Update - Update plugins.
 - New - Support the new product comparison plugin.
 - Improve - Add new options to display social icons on header and topbar (using shortcode `[sober_social_menu]`).
 - Improve - Add a new option to display the search form in the flyout menu of header v6.
-
-**_Addons Plugin_**
-
 - New - Add new shortcode `[sober_social_menu]`
 - Improve - Add new option to display default products in Product Grid shortcodes and Elementor widgets.
 
-**Version 3.4.13**
-
-**_Theme_**
+## Version 3.4.13
 
 - Update - Update plugins.
 - Fix - CSS of the Cart and Checkout blocks.
-
-**_Addons Plugin_**
-
 - Fix - Error of the Partners shortcodes if the WPB plugin is not installed.
 
-**Version 3.4.12**
-
-**_Theme_**
+## Version 3.4.12
 
 - Update - Update plugins.
 - Improve - Support X icon with x.com domain URLs.
@@ -268,49 +214,32 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - The mini cart does not update sometimes.
 - Fix - Warnings with the Instagram feed.
 - Fix - Warnings with PHP 8.
-
-**_Addons Plugin_**
-
 - Fix - Error when setting the portfolio page as the frontpage.
 
-**Version 3.4.11**
-
-**_Theme_**
+## Version 3.4.11
 
 - Fix - Out-of-date templates of WooCommerce.
 - Fix - Product tabs do not work properly with custom catalog template of Elementor Pro.
-
-**_Addons Plugin_**
-
 - Tweak - Allow Youtube iframe in the size guide content.
 - Fix - Lacks of style for the Team Member widget of Elementor when there is no social icons.
 
-**Version 3.4.10**
-
-**_Theme_**
+## Version 3.4.10
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
 - Fix - Fix warnings from Instagram feed.
 - Fix - Layout issues of product layout v6.
 
-**Version 3.4.9**
-
-**_Theme_**
+## Version 3.4.9
 
 - Update - Update plugins.
 - Fix - Layout issues of the checkout page with 2 columns.
 - Fix - CSS issues of the wishlist button on mobile.
-
-**_Addons Plugin_**
-
 - Fix - Warnings with Elementor widgets.
 - Fix - Icons issue with updated FontAwesome5 of WPBakery Page Builder.
 - Fix - The Products Filter widget does not work properly with Arabic language.
 
-**Version 3.4.8**
-
-**_Theme_**
+## Version 3.4.8
 
 - Update - Update plugins.
 - New - Add a new option for checkout layout 2 columns
@@ -318,76 +247,51 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - The issue with the transparent header on My Account page
 - Fix - Typography settings do not preview properly
 
-**Version 3.4.7**
-
-**_Theme_**
+## Version 3.4.7
 
 - Improve - Support a new wishlist plugin that provides more features than the current one does. [WCBoost - Wishlist](https://wcboost.com/plugin/woocommerce-wishlist/)
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.4.6**
-
-**_Theme_**
+## Version 3.4.6
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.4.5**
-
-**_Theme_**
+## Version 3.4.5
 
 - Update - Update plugins.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.4.4**
-
-**_Theme_**
+## Version 3.4.4
 
 - Update - Update pluings.
 - Improve - Minify CSS files to improve performance.
 - Fix - Out-of-date templates of WooCommerce.
 
-**Version 3.4.3**
-
-**_Theme_**
+## Version 3.4.3
 
 - Update - Update plugins.
 - Update - Update included templates.
 - Improve - Support more social icons (of Whatsapp, Amazon, Snapchat, Telegram, Slack and email).
 - Fix - JS errors with the Display Settings meta box.
-
-**_Addons Plugin_**
-
 - Fix - The **Product Tabs** does't follow the option of `orderby`.
 
-**Version 3.4.2**
-
-**_Theme_**
+## Version 3.4.2
 
 - Improve - Add a new option for the search icon on the mobile header.
-
-**_Addons Plugin_**
-
 - Tweak the products filter widget to support custom stock status.
 - Fix - Error with the new update of the Elementor plugin.
 
-**Version 3.4.1**
-
-**_Theme_**
+## Version 3.4.1
 
 - Update - Update plugins.
 - Update - Update included templates.
 - Improve - Support the Discord icon in the social menu.
 - Fix - Conflit issues with some plugins that call WC frontend hooks in the backend
-
-**_Addons Plugin_**
-
 - Fix - The bug of missing close tag `</shortcodes>` in the file wpml-config.xml
 - Fix - Warings of undefined array index in Elementor widget Banner Image
 
-**Version 3.4.0**
-
-**_Theme_**
+## Version 3.4.0
 
 - Update - Update plugins.
 - Improve - Support the product gallery video in the quick-view modal.
@@ -397,9 +301,6 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - The bug with the normal sticky header on the cart page.
 - Fix - Compatibility issues with WPML plugin.
 - Dev - Add the filter `sober_sticky_add_to_cart_image_size`.
-
-**_Addons Plugin_**
-
 - Fix JS issues with ajax calls of product shortcodes.
 - Fix bug of the Products Filter widget with numeric attributes.
 - Fix bug of the Products Filter widget with Elementor Pro.
@@ -407,12 +308,12 @@ This release of Sober Addons includes substantial code changes that require tran
 - Improve the map shortcodes to get data from OpenStreetMap when the Google Map API is limited.
 - Fix compatibility issues with the WPML plugin.
 
-**Version 3.3.1**
+## Version 3.3.1
 
 - Update - Update included template files.
 - Fix - Missing "Sofia Pro" font in the typography options.
 
-**Version 3.3.0**
+## Version 3.3.0
 
 - Update - Update plugins.
 - New - Add options for sticky add-to-cart bar on product pages.
@@ -422,13 +323,13 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Search form issues with Polylang.
 - Fix - Ajax add to cart button not updating fragments.
 
-**Version 3.2.6**
+## Version 3.2.6
 
 - Update - Update plugins.
 - Improve - Support searching products by SKU (require updating the addons plugin)
 - Fix - Layout issues with RTL on WP 5.9
 
-**Version 3.2.5**
+## Version 3.2.5
 
 - Update - Update plugins.
 - Update - Update WooCommerce templates.
@@ -436,15 +337,11 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Product Tabs doesn't show products of the "All products" tab.
 - Fix - Product Filter widget doesn't show products.
 
-**Version 3.2.4**
+## Version 3.2.4
 
 - Fix - Fix issues with Kirki plugin by stoping using the Kirki:get_option method.
 
-**Version 3.2.3**
-
-- Fix - Fix issues with the Kirki plugin by stoping using the Kirki:get_option method.
-
-**Version 3.2.3**
+## Version 3.2.3
 
 - Update - Update plugins.
 - Improve - Update the ajax add-to-cart on the single product page.
@@ -454,7 +351,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Compatibility issue with Yith Bundled Product PRO.
 - Fix - Issue of NEW products with WPML.
 
-**Version 3.2.2**
+## Version 3.2.2
 
 - Update - Update plugins.
 - Improve - Add the "Sofia Pro" font to the typography options.
@@ -462,7 +359,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Fix CSS issues with WooCommerce Product Bundles plugin.
 - Dev - Add a new filter for the SVG icons.
 
-**Version 3.2.1**
+## Version 3.2.1
 
 - Update - Update plugins.
 - Improve - Add a new option to show active filters to the products filter widget.
@@ -472,7 +369,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - The shopping cart icon is displayed incorrectly.
 - Fix - Some accessibility issues were reported by Google PageSpeed Insights.
 
-**Version 3.2.0**
+## Version 3.2.0
 
 - New - Add a new Products Filter widget (No need the bundled plugin anymore)
 - Update - Update plugins.
@@ -485,7 +382,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Some RTL layout issues
 - Fix - The layout issue of the Instagram widget if it is used in the Elementor editor
 
-**Version 3.1.3**
+## Version 3.1.3
 
 - Update - WooCommerce templates.
 - Improve - Mega menu with new settings that make editting columns easier.
@@ -493,7 +390,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - issue of the preloader on Safari browser.
 - Fix - issue of the Size Guide that display on wrong products.
 
-**Version 3.1.2**
+## Version 3.1.2
 
 - Update - Update plugins.
 - Update - Update WooCommerce templates.
@@ -505,7 +402,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Maintenance mode not working with some special pages.
 - Fix - Responsive issue of Collection Carousel element.
 
-**Version 3.1.1**
+## Version 3.1.1
 
 - Update - Update plugins.
 - Improve - Add the srcset attribute to product gallery thumbnails.
@@ -513,7 +410,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Issue of the custom footer background color.
 - Fix - Product videos keep playing in background.
 
-**Version 3.1.0**
+## Version 3.1.0
 
 - New - Add new options for the side menu of header v6.
 - New - Add new elements for the portfolio.
@@ -531,11 +428,11 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Instagram widget now using new API.
 - Fix - JS error that appears in Elementor editor.
 
-**Version 3.0.2**
+## Version 3.0.2
 
 - Fix - White screen issue of version 3.0.1.
 
-**Version 3.0.1**
+## Version 3.0.1
 
 - Update - Update plugins.
 - Fix - Issue of preloader with email links.
@@ -543,7 +440,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Option for custom Fetetured badge not working.
 - Fix - Ajax shop navigation not working in some situations.
 
-**Version 3.0.0**
+## Version 3.0.0
 
 - New - Add 4 new homepage layouts.
 - New - Support Elementor Page Builder plugin.
@@ -566,39 +463,39 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Issues of wishlist with WPML.
 - Fix - Issues of ajax requires with cache plugins.
 
-**Version 2.3.1**
+## Version 2.3.1
 
 - Update - Update plugins.
 - Update - Included WooCommerce templates.
 
-**Version 2.3.0**
+## Version 2.3.0
 
 - Update - Update plugins.
 - Update - WooCommerce templates.
 - Enhancement - Add a new option to display stars rating on product cataloge pages.
 
-**Version 2.2.2**
+## Version 2.2.2
 
 - Update - Update plugins.
 - Update - WooCommerce templates.
 
-**Version 2.2.1**
+## Version 2.2.1
 
 - Update - Update plugins.
 - Fix - Missing H1 tag on homepage.
 
-**Version 2.2.0**
+## Version 2.2.0
 
 - Update - Update plugins.
 - Update - WooCommerce templates.
 - Fix - Wishlist items are not translated with WPML.
 
-**Version 2.1.8**
+## Version 2.1.8
 
 - Update - Update plugins.
 - Fix - Add new option of Instagram Access Token to fix the issue of Instagram feed.
 
-**Version 2.1.7**
+## Version 2.1.7
 
 - New - Support and include plugin YellowPencil. The plugin file is included in the theme package.
 - Update - Update plugins
@@ -608,21 +505,21 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Style of the checkbox in the login form
 - Fix - Compatibility issue with the Jetpack lazy loads module
 
-**Version 2.1.6**
+## Version 2.1.6
 
 - Improve - Security improvements
 
-**Version 2.1.5**
+## Version 2.1.5
 
 - Update - Update plugins.
 - Improve - Security improvements
 
-**Version 2.1.4**
+## Version 2.1.4
 
 - Update - Update WooCommerce templates.
 - Update - Update plugins.
 
-**Version 2.1.3**
+## Version 2.1.3
 
 - Fix - Responsiveness issue on checkout page
 - Fix - Menu settings stop working on WP 5.1
@@ -630,14 +527,14 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Don't load Google fonts when there is no fonts selected
 - Fix - Mobile menu alignment issue
 
-**Version 2.1.2**
+## Version 2.1.2
 
 - New - Add a new option of product gallery auto-height.
 - New - Add new options of mobile menu typography.
 - Update - Update WooCommerce templates.
 - Tweak - Improve checkout layout on mobile.
 
-**Version 2.1.1**
+## Version 2.1.1
 
 - New - Add new Instagram widget (in Sober Addons plugin). Remove recommendation of using plugin for this widget.
 - Update - Update plugins.
@@ -648,7 +545,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Remove warning in the backend with WooCommerce 3.5.4.
 - Fix - WooCommerce notices miss icons.
 
-**Version 2.1.0**
+## Version 2.1.0
 
 - New - Supports Gutenberg blocks.
 - Update - Update plugins.
@@ -656,14 +553,14 @@ This release of Sober Addons includes substantial code changes that require tran
 - Tweak - Support Jetpack lazy load images.
 - Tweak - Support to close popup with a helper class `.close-popup-trigger`. [Learn more](/sober/misc/popup/#close-popup-with-a-custom-element)
 
-**Version 2.0.23**
+## Version 2.0.23
 
 - Update - Update template files of WooCommerce version 3.5.1
 - Fix - Smart sticky header with topbar on mobile
 - Fix - Product variation label swatches.
 - Fix - CSS issue of header layout v3.
 
-**Version 2.0.22**
+## Version 2.0.22
 
 - Update - Update plugins.
 - Update - Update template files of WooCommerce version 3.5.0.
@@ -671,7 +568,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Quick view button not working.
 - Fix - Issue of closeable topbar with sticky header.
 
-**Version 2.0.21**
+## Version 2.0.21
 
 - Update - Update plugins.
 - Tweak - Make quantity input easier for use on mobile.
@@ -682,25 +579,25 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - CSS issue 404 page with the minimal page header.
 - Fix - Javascript issue of menu effect "slide".
 
-**Version 2.0.20**
+## Version 2.0.20
 
 - Update - Update WooCommerce template files.
 - Tweak - Add a new option for sharing products via Google Plus.
 - Fix - Banners without URL should not have the link.
 - Fix - Shop layout when resize browser.
 
-**Version 2.0.19**
+## Version 2.0.19
 
 - Fix - Stretch row on RTL layout.
 - Fix - Fix the login menu on mobile menu.
 - Fix - Fix some CSS issues.
 
-**Version 2.0.18**
+## Version 2.0.18
 
 - Update - Update WPBakery Page Builder.
 - Fix - Fix incorrect header background.
 
-**Version 2.0.17**
+## Version 2.0.17
 
 - New - Add new option for displaying topbar on mobile.
 - Update - Update plugins
@@ -714,7 +611,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Password strength meter doesn't work on register page.
 - Fix - Incorrect header background on homepage.
 
-**Version 2.0.16**
+## Version 2.0.16
 
 - New - Add a new option for the login icon behaviour.
 - Update - Update WooCommerce template files of version 3.4.1
@@ -723,7 +620,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Hidden button on the wishlist page.
 - Fix - Shop page header doesn't show up if the shop page is set as the homepage.
 
-**Version 2.0.15**
+## Version 2.0.15
 
 - Update - Update WooCommerce template files of version 3.4.0
 - Update - Update plugins
@@ -733,12 +630,12 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Fix issue of product style 3.
 - Fix - Fix issue of language and currency dropdown on sticky header.
 
-**Version 2.0.14**
+## Version 2.0.14
 
 - New - Add a new option to add wishlist to mobile menu.
 - Fix - Footer Instagram doesn't show images.
 
-**Version 2.0.13**
+## Version 2.0.13
 
 - Improve - Display categories in selected order on shop toolbar.
 - Fix - Header position issue after closing the top bar.
@@ -746,36 +643,36 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Duplicates shopping cart icon on the mobile menu if using the custom icon.
 - Fix - Footer Instagram doesn't show images.
 
-**Version 2.0.12**
+## Version 2.0.12
 
 - Fix - Footer Instagram feed doesn't display photos
 
-**Version 2.0.11**
+## Version 2.0.11
 
 - Update - Update plugins
 - Fix - Setting of ajax add to cart on single product page is missing
 - Fix - Typograhpy settings don't work with default fonts
 - Fix - Product shortcodes now supports default sorting of WooCommerce
 
-**Version 2.0.10**
+## Version 2.0.10
 
 - Update - update WooCommerce's template files
 - Update - update Sober Addons plugin to make Banner Grid 4 supports reverse order
 
-**Version 2.0.9**
+## Version 2.0.9
 
 - New - Add a new option to keep using category/tag tabs on category pages
 - Update - update WooCommerce's templates to fully support WooCommerce 3.3.x
 - Improve - update the quantity input structure and handler
 - Fix - fix position problem of add-to-cart button on mobile
 
-**Version 2.0.8**
+## Version 2.0.8
 
 - All product taxonomies now can change page header with the text color
 - Widget social media now supports Youtube and Houzz
 - Fix problem of Instagram feed doesn't show images
 
-**Version 2.0.7**
+## Version 2.0.7
 
 - Add "email" option to product sharing
 - Add new options to control top & bottom spacing of pages
@@ -790,12 +687,12 @@ This release of Sober Addons includes substantial code changes that require tran
 - Improve CSS of header v4
 - Improve Instagram images at footer with srcset attribute
 
-**Version 2.0.6**
+## Version 2.0.6
 
 - Fix product tab link not working
 - Fix issue of typography option
 
-**Version 2.0.5**
+## Version 2.0.5
 
 - Add a new option to handle the shop tabs behaviour
 - Add a new option to enable zoom function on the single product page
@@ -806,7 +703,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix bug mobile menu is not clickable on RTL sites.
 - Fix bug of the load more button with ajax product filter
 
-**Version 2.0.4**
+## Version 2.0.4
 
 - Add new option to turn off the product lightbox
 - Add new option to select search content of the search modal on header
@@ -821,7 +718,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix incorrect width of photos in Instagram feed on footer
 - Fix some small issues in CSS
 
-**Version 2.0.3**
+## Version 2.0.3
 
 - Add new option for Shopping cart & Wishlist behaviour
 - Add new option for selecting mobile header icon: shopping cart or wishlist icon
@@ -844,7 +741,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix bug of quick-view button doesn't work on search modal
 - Fix bug of product tabs element with new product grid layout
 
-**Version 2.0.2**
+## Version 2.0.2
 
 - New - New option to show a notification after added a product to cart successfully
 - Update - Update WooCommerce's templates
@@ -858,13 +755,13 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix - Product image lightbox open wrong image
 - Fix - Some options can't be translated with WPML
 
-**Version 2.0.1**
+## Version 2.0.1
 
 - New option for enable product sorting on the shop page
 - Update plugins
 - Fix bug of missing custom cart icons
 
-**Version 2.0.0**
+## Version 2.0.0
 
 - New - [Home v11](http://demo.uix.store/sober-furniture/) for furniture shop
 - New - [Home v12](http://demo.uix.store/sober-furniture/home-v12/?header_layout=v2&header_wrapper=wrapped&footer_widgets_layout=2-columns&footer_content_enable=1&footer_instagram=1) for furniture shop
@@ -886,7 +783,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix next & previous link texts are no translateable
 - Fix some style issues of RTL
 
-**Version 1.2.3**
+## Version 1.2.3
 
 - Update WooCommerce template to version 3.0.7
 - Update social menu icon: supports VK network
@@ -897,7 +794,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix RTL style of product gallery
 - Fix product filter doesn't scroll on mobile horizontal
 
-**Version 1.2.2**
+## Version 1.2.2
 
 - Update WooCommerce's templates to compatible with WooCommerce 3.0.6
 - Fix issue of the product gallery lightbox always show the main image first
@@ -910,7 +807,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix style of select city field on checkout page
 - Fix the warning about undefined DOING_AJAX constant
 
-**Version 1.2.1**
+## Version 1.2.1
 
 - Fully support WooCommerce 3.0.x
 - Product gallery is presented as a slider, improve UX
@@ -924,7 +821,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix dropdown arrow icon of variable products isn't clickable
 - Fix the issue of typography options for product short description
 
-**Version 1.2.0**
+## Version 1.2.0
 
 - Add support for WooCommerce version 3.0
 - Add Typography settings in Customizer
@@ -937,7 +834,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix CSS issue of element Product Carousel
 - Fix the quick-view issue of external/affiliate products
 
-**Version 1.1.5**
+## Version 1.1.5
 
 - Add new options to add more content to bottom of footer
 - Add a new option to enable portfolio sharing
@@ -948,14 +845,14 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix layout issue on shop page with category boxes
 - Fix warning message when a product has no price
 
-**Version 1.1.4**
+## Version 1.1.4
 
 - Add new option in Customize > Shop > General that allow to open the shop cart modal after successful addition
 - Fix shopping cart icon style issue
 - Fix style button "Add to wishlist" in loading style
 - Fix a small issues in RTL support
 
-**Version 1.1.3**
+## Version 1.1.3
 
 - Add new option in WooCommerce > Settings > Product > Display to enable ajax add to cart on single product
 - Add new option to arrange and toggle header icons
@@ -971,7 +868,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix bug portfolio page setting doesn't work (please update Sober Addons plugin to 1.2.3)
 - Fix bug wrong email format of "Contact Box" element (please update Sober Addons plugin to 1.2.3)
 
-**Version 1.1.2**
+## Version 1.1.2
 
 - Add a new option to select menu hover animation
 - Add a new option to show/hide blog category list
@@ -985,7 +882,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix the javascript error of page header parallax
 - Fix issue when has no page header on blog page
 
-**Version 1.1.1**
+## Version 1.1.1
 
 - Add new option for page header parallax
 - Add new options to manage product filter tab on shop page
@@ -1001,7 +898,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix warning "Divide by zero"
 - Fix partner images are cropped (Please update Sober Addons plugin to have this fix)
 
-**Version 1.1.0**
+## Version 1.1.0
 
 - New - Support portfolio
 - New - Support product variation color swatches with plugin [WooCommerce Variation Swatches](https://wordpress.org/plugins/variation-swatches-for-woocommerce/)
@@ -1015,7 +912,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix bug about responsive
 - Fix warning when a product has no price
 
-**Version 1.0.8**
+## Version 1.0.8
 
 - Improvement performance
 - Improvement shop cart display on mobile
@@ -1023,13 +920,13 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix issue modal can't scroll
 - Fix product images are not showed on mobile when quick-view is off
 
-**Version 1.0.7**
+## Version 1.0.7
 
 - Add infinity scroll for shop page
 - Improve user experience on mobile for product list and product style 1
 - Fix mega menu settings lost data when save
 
-**Version 1.0.6**
+## Version 1.0.6
 
 - Update Sober Addons plugin to version 1.1.1
 - Update Soo Wishlist plugin to version 1.0.1
@@ -1042,7 +939,7 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix bug logo margin can not be applied
 - Fix normal sticky header style on Cart, Wishlist, Order Tracking pages
 
-**Version 1.0.5**
+## Version 1.0.5
 
 - Update Sober Addons plugin to version 1.1
 - Start supporting Yoast SEO breadcrumb
@@ -1051,13 +948,13 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix sticky header style on pages which have no page header
 - Fix product variation dropdown style on Mac OS
 
-**Version 1.0.4**
+## Version 1.0.4
 
 - Improve performance by reducing site size
 - Press ESC button to close modal
 - Add sticky header feature
 
-**Version 1.0.3**
+## Version 1.0.3
 
 - Improve responsive display on mobile
 - Improve performance
@@ -1065,19 +962,19 @@ This release of Sober Addons includes substantial code changes that require tran
 - Fix dropdown style problem on Safari
 - Fix search icon in mobile menu
 
-**Version 1.0.2**
+## Version 1.0.2
 
 - Use SVG for default logo
 - Improve mobile menu performance
 - Fix error when WooCommerce plugin is not activated
 
-**Version 1.0.1**
+## Version 1.0.1
 
 - Add product option that allow to set a product as new product
 - Add configuration file for supporting WPML
 - Update recommended plugin list
 - Fix some mirror issues in CSS
 
-**Version 1.0**
+## Version 1.0
 
 - Initial release
