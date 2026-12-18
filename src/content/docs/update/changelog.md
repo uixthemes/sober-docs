@@ -6,6 +6,11 @@ sidebar:
   order: 3
 ---
 
+**Version 3.6.8**
+
+- Updated - Update bundled plugins.
+- Updated - Update WooCommerce templates.
+
 **Version 3.6.7**
 
 - Updated - Update bundled plugins.
@@ -41,11 +46,12 @@ sidebar:
 
 **Version 3.6.0**
 
-- Security - Fixed broken access control in the save_menu_item_data function by adding proper permission and nonce checks.
+- Security - Fixed broken access control in the `save_menu_item_data` function by adding proper permission and nonce checks.
 
 **Version 3.5.13**
-Update - Update bundled plugins.
-Update - Update WC templates.
+
+- Update - Update bundled plugins.
+- Update - Update WC templates.
 
 **Version 3.5.12**
 
